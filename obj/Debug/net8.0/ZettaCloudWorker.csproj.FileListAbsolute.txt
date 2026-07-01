@@ -1,3 +1,8 @@
+C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.csproj.AssemblyReference.cache
+C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.AssemblyInfoInputs.cache
+C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.AssemblyInfo.cs
+C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.csproj.CoreCompileInputs.cache
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\appsettings.Development.json
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\appsettings.json
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\ZettaCloudWorker.exe
@@ -5,6 +10,9 @@ C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\b
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\ZettaCloudWorker.runtimeconfig.json
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\ZettaCloudWorker.dll
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\ZettaCloudWorker.pdb
+C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\AWSSDK.Core.dll
+C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\AWSSDK.S3.dll
+C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\AWSSDK.SQS.dll
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
@@ -35,11 +43,6 @@ C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\b
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
-C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.csproj.AssemblyReference.cache
-C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.AssemblyInfoInputs.cache
-C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.AssemblyInfo.cs
-C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.csproj.CoreCompileInputs.cache
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaClo.03CAED9E.Up2Date
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.dll
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\refint\ZettaCloudWorker.dll
