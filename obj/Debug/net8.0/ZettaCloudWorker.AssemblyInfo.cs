@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ZettaCloudWorker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+110256579e0e3501ebfb349c328452c5a78665f6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e1fc7b2ba98ac419c0c562c478d2a27c6427a86c")]
 [assembly: System.Reflection.AssemblyProductAttribute("ZettaCloudWorker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ZettaCloudWorker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -8,6 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="AWS.Logger.AspNetCore" Version="4.0.2" />
     <PackageReference Include="AWSSDK.S3" Version="4.0.100" />
     <PackageReference Include="AWSSDK.SQS" Version="4.0.100" />
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />

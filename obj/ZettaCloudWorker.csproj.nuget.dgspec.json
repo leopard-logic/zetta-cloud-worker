@@ -43,6 +43,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "AWS.Logger.AspNetCore": {
+              "target": "Package",
+              "version": "[4.0.2, )"
+            },
             "AWSSDK.S3": {
               "target": "Package",
               "version": "[4.0.100, )"

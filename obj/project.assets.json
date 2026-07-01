@@ -2,6 +2,57 @@
   "version": 3,
   "targets": {
     "net8.0": {
+      "AWS.Logger.AspNetCore/4.0.2": {
+        "type": "package",
+        "dependencies": {
+          "AWS.Logger.Core": "4.0.2",
+          "Microsoft.Extensions.Configuration": "2.1.1",
+          "Microsoft.Extensions.DependencyInjection": "2.1.1",
+          "Microsoft.Extensions.Logging": "2.1.1"
+        },
+        "compile": {
+          "lib/net8.0/AWS.Logger.AspNetCore.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/AWS.Logger.AspNetCore.dll": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "AWS.Logger.Core/4.0.2": {
+        "type": "package",
+        "dependencies": {
+          "AWSSDK.CloudWatchLogs": "4.0.8.4"
+        },
+        "compile": {
+          "lib/net8.0/AWS.Logger.Core.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/AWS.Logger.Core.dll": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "AWSSDK.CloudWatchLogs/4.0.8.4": {
+        "type": "package",
+        "dependencies": {
+          "AWSSDK.Core": "[4.0.0.32, 5.0.0)"
+        },
+        "compile": {
+          "lib/net8.0/AWSSDK.CloudWatchLogs.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/AWSSDK.CloudWatchLogs.dll": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
       "AWSSDK.Core/4.0.100": {
         "type": "package",
         "compile": {
@@ -739,6 +790,78 @@
     }
   },
   "libraries": {
+    "AWS.Logger.AspNetCore/4.0.2": {
+      "sha512": "dWXzTszyfwcYJQ63ZiLElJJiGCq7wjOYzUyICZu0yFO1m2DMtXY8txyjTU352KbcAsrkSqUJJJq4sA6KeQLqtQ==",
+      "type": "package",
+      "path": "aws.logger.aspnetcore/4.0.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE",
+        "README.md",
+        "aws.logger.aspnetcore.4.0.2.nupkg.sha512",
+        "aws.logger.aspnetcore.nuspec",
+        "icon.png",
+        "lib/net8.0/AWS.Logger.AspNetCore.dll",
+        "lib/net8.0/AWS.Logger.AspNetCore.pdb",
+        "lib/net8.0/AWS.Logger.AspNetCore.xml",
+        "lib/netstandard2.0/AWS.Logger.AspNetCore.dll",
+        "lib/netstandard2.0/AWS.Logger.AspNetCore.pdb",
+        "lib/netstandard2.0/AWS.Logger.AspNetCore.xml"
+      ]
+    },
+    "AWS.Logger.Core/4.0.2": {
+      "sha512": "XJeElW1CZpVGCVhZDN/msB5YT9Z3Jvg/N6JDvdwn5sRQ4d7ghLMxCVwwsrf3Qhmz2IoVEUIUULla/9GvSrnohw==",
+      "type": "package",
+      "path": "aws.logger.core/4.0.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE",
+        "README.md",
+        "aws.logger.core.4.0.2.nupkg.sha512",
+        "aws.logger.core.nuspec",
+        "icon.png",
+        "lib/net472/AWS.Logger.Core.dll",
+        "lib/net472/AWS.Logger.Core.pdb",
+        "lib/net472/AWS.Logger.Core.xml",
+        "lib/net8.0/AWS.Logger.Core.dll",
+        "lib/net8.0/AWS.Logger.Core.pdb",
+        "lib/net8.0/AWS.Logger.Core.xml",
+        "lib/netstandard2.0/AWS.Logger.Core.dll",
+        "lib/netstandard2.0/AWS.Logger.Core.pdb",
+        "lib/netstandard2.0/AWS.Logger.Core.xml"
+      ]
+    },
+    "AWSSDK.CloudWatchLogs/4.0.8.4": {
+      "sha512": "KnyLCC3tpEDgVkRmVG1PD129hpvwtq68SHW3KX9CFRwC00yIUxC5LHv9kwZPu6YzjQ0JmEmeHE6v/qFMeCVMOA==",
+      "type": "package",
+      "path": "awssdk.cloudwatchlogs/4.0.8.4",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "analyzers/dotnet/cs/AWSSDK.CloudWatchLogs.CodeAnalysis.dll",
+        "analyzers/dotnet/cs/SharedAnalysisCode.dll",
+        "awssdk.cloudwatchlogs.4.0.8.4.nupkg.sha512",
+        "awssdk.cloudwatchlogs.nuspec",
+        "images/AWSLogo.png",
+        "lib/net472/AWSSDK.CloudWatchLogs.dll",
+        "lib/net472/AWSSDK.CloudWatchLogs.pdb",
+        "lib/net472/AWSSDK.CloudWatchLogs.xml",
+        "lib/net8.0/AWSSDK.CloudWatchLogs.dll",
+        "lib/net8.0/AWSSDK.CloudWatchLogs.pdb",
+        "lib/net8.0/AWSSDK.CloudWatchLogs.xml",
+        "lib/netcoreapp3.1/AWSSDK.CloudWatchLogs.dll",
+        "lib/netcoreapp3.1/AWSSDK.CloudWatchLogs.pdb",
+        "lib/netcoreapp3.1/AWSSDK.CloudWatchLogs.xml",
+        "lib/netstandard2.0/AWSSDK.CloudWatchLogs.dll",
+        "lib/netstandard2.0/AWSSDK.CloudWatchLogs.pdb",
+        "lib/netstandard2.0/AWSSDK.CloudWatchLogs.xml",
+        "tools/install.ps1",
+        "tools/uninstall.ps1"
+      ]
+    },
     "AWSSDK.Core/4.0.100": {
       "sha512": "7BqWwpzoTYsG5w7H2yuhdu7ZG2cw6GANhkKCzygGv0hoOaCXYy4fQu1satpGJ2wtTErM2aXkdo6qKDHgIeSVkA==",
       "type": "package",
@@ -1943,6 +2066,7 @@
   },
   "projectFileDependencyGroups": {
     "net8.0": [
+      "AWS.Logger.AspNetCore >= 4.0.2",
       "AWSSDK.S3 >= 4.0.100",
       "AWSSDK.SQS >= 4.0.100",
       "Microsoft.Extensions.Hosting >= 8.0.1",
@@ -1991,6 +2115,10 @@
       "net8.0": {
         "targetAlias": "net8.0",
         "dependencies": {
+          "AWS.Logger.AspNetCore": {
+            "target": "Package",
+            "version": "[4.0.2, )"
+          },
           "AWSSDK.S3": {
             "target": "Package",
             "version": "[4.0.100, )"

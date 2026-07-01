@@ -1,9 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "g3t0xn52MsM=",
+  "dgSpecHash": "iQqhJnPkcJM=",
   "success": true,
   "projectFilePath": "C:\\Users\\marce\\OneDrive\\Desktop\\projetos github\\projeto cloud\\ZettaCloudWorker\\ZettaCloudWorker.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\marce\\.nuget\\packages\\aws.logger.aspnetcore\\4.0.2\\aws.logger.aspnetcore.4.0.2.nupkg.sha512",
+    "C:\\Users\\marce\\.nuget\\packages\\aws.logger.core\\4.0.2\\aws.logger.core.4.0.2.nupkg.sha512",
+    "C:\\Users\\marce\\.nuget\\packages\\awssdk.cloudwatchlogs\\4.0.8.4\\awssdk.cloudwatchlogs.4.0.8.4.nupkg.sha512",
     "C:\\Users\\marce\\.nuget\\packages\\awssdk.core\\4.0.100\\awssdk.core.4.0.100.nupkg.sha512",
     "C:\\Users\\marce\\.nuget\\packages\\awssdk.s3\\4.0.100\\awssdk.s3.4.0.100.nupkg.sha512",
     "C:\\Users\\marce\\.nuget\\packages\\awssdk.sqs\\4.0.100\\awssdk.sqs.4.0.100.nupkg.sha512",
