@@ -49,3 +49,5 @@ C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\o
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.pdb
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ZettaCloudWorker.genruntimeconfig.cache
 C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\obj\Debug\net8.0\ref\ZettaCloudWorker.dll
+C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\OpenSearch.Client.dll
+C:\Users\marce\OneDrive\Desktop\projetos github\projeto cloud\ZettaCloudWorker\bin\Debug\net8.0\OpenSearch.Net.dll

@@ -1,12 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "GoomFAqbdII=",
+  "dgSpecHash": "g3t0xn52MsM=",
   "success": true,
   "projectFilePath": "C:\\Users\\marce\\OneDrive\\Desktop\\projetos github\\projeto cloud\\ZettaCloudWorker\\ZettaCloudWorker.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\marce\\.nuget\\packages\\awssdk.core\\4.0.100\\awssdk.core.4.0.100.nupkg.sha512",
     "C:\\Users\\marce\\.nuget\\packages\\awssdk.s3\\4.0.100\\awssdk.s3.4.0.100.nupkg.sha512",
     "C:\\Users\\marce\\.nuget\\packages\\awssdk.sqs\\4.0.100\\awssdk.sqs.4.0.100.nupkg.sha512",
+    "C:\\Users\\marce\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",
     "C:\\Users\\marce\\.nuget\\packages\\microsoft.extensions.configuration\\8.0.0\\microsoft.extensions.configuration.8.0.0.nupkg.sha512",
     "C:\\Users\\marce\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\8.0.0\\microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512",
     "C:\\Users\\marce\\.nuget\\packages\\microsoft.extensions.configuration.binder\\8.0.2\\microsoft.extensions.configuration.binder.8.0.2.nupkg.sha512",
@@ -34,7 +35,12 @@
     "C:\\Users\\marce\\.nuget\\packages\\microsoft.extensions.options\\8.0.2\\microsoft.extensions.options.8.0.2.nupkg.sha512",
     "C:\\Users\\marce\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\8.0.0\\microsoft.extensions.options.configurationextensions.8.0.0.nupkg.sha512",
     "C:\\Users\\marce\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512",
-    "C:\\Users\\marce\\.nuget\\packages\\system.diagnostics.eventlog\\8.0.1\\system.diagnostics.eventlog.8.0.1.nupkg.sha512"
+    "C:\\Users\\marce\\.nuget\\packages\\opensearch.client\\1.8.0\\opensearch.client.1.8.0.nupkg.sha512",
+    "C:\\Users\\marce\\.nuget\\packages\\opensearch.net\\1.8.0\\opensearch.net.1.8.0.nupkg.sha512",
+    "C:\\Users\\marce\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512",
+    "C:\\Users\\marce\\.nuget\\packages\\system.diagnostics.diagnosticsource\\6.0.1\\system.diagnostics.diagnosticsource.6.0.1.nupkg.sha512",
+    "C:\\Users\\marce\\.nuget\\packages\\system.diagnostics.eventlog\\8.0.1\\system.diagnostics.eventlog.8.0.1.nupkg.sha512",
+    "C:\\Users\\marce\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
   ],
   "logs": []
 }
