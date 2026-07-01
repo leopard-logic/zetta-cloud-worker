@@ -1,26 +1,36 @@
-Zetta Cloud Worker
+<div align="center">
 
-Arquitetura de microsserviço orientada a eventos para processamento e diagnóstico de hardware, desenvolvida em .NET 8.
+# Zetta Cloud Worker
 
-Stack Tecnológica
-Linguagem: C# (.NET 8)
+O **Zetta Cloud Worker** é o núcleo de processamento assíncrono da plataforma **Zetta IA e TI**. 
+Arquitetura robusta focada em diagnóstico técnico de hardware e análise de dados em nuvem.
 
-Mensageria: AWS SQS (processamento assíncrono)
+---
 
-Storage: AWS S3 (armazenamento de laudos)
+### Stack Tecnológica
 
-Search Engine: OpenSearch / Elasticsearch (indexação e busca)
+| Tecnologia | Função |
+| :--- | :--- |
+| **C# (.NET 8)** | Core do serviço |
+| **AWS SQS** | Mensageria assíncrona |
+| **AWS S3** | Armazenamento de laudos |
+| **OpenSearch** | Busca e Analytics |
+| **Docker** | Conteinerização |
 
-Versionamento: Git (Feature Branching Workflow)
+---
 
-Funcionalidades
-Consumo resiliente de filas SQS com simulação local.
+###  Funcionalidades Principais
 
-Identificação automática de falhas críticas de hardware.
+✨ **Consumo Resiliente** de filas SQS com identificação de lote.  
+📦 **Storage Inteligente** com backup automatizado no AWS S3.  
+🔍 **Indexação em Tempo Real** para consultas analíticas no OpenSearch.  
+📊 **Telemetria Estruturada** preparada para integração com AWS CloudWatch.
 
-Upload automatizado de diagnósticos para Buckets S3.
+---
 
-Indexação em tempo real para análises estruturadas via OpenSearch.
+### 💡 Sobre a Zetta IA e TI
 
-Sobre o Projeto
-Desenvolvido para a Zetta IA e TI com foco em engenharia de sistemas cloud-native e otimização de fluxos de consultoria técnica.
+Desenvolvido por **Marcelo Eduardo Lopes**.  
+Soluções avançadas em TI e consultoria técnica de hardware, integrando análise de dados e arquitetura *Cloud-Native*.
+
+---
