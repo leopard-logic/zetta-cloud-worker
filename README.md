@@ -9,7 +9,7 @@ Arquitetura robusta focada em diagnóstico técnico de hardware e análise de da
 
 ### Stack Tecnológica
 
-| Tecnologia | Função |
+| Tecnologia | Funcao |
 | :--- | :--- |
 | **C# (.NET 8)** | Core do serviço |
 | **AWS SQS** | Mensageria assíncrona |
